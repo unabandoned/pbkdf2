@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.2.8](https://github.com/unabandoned/pbkdf2/compare/pbkdf2-v3.2.7...pbkdf2-v3.2.8) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#54](https://github.com/unabandoned/pbkdf2/issues/54)) ([6ade9e2](https://github.com/unabandoned/pbkdf2/commit/6ade9e2a85fca2a5ee7eb2eec821fb1116b56f32))
+
 ## [3.2.7](https://github.com/unabandoned/pbkdf2/compare/pbkdf2-v3.2.6...pbkdf2-v3.2.7) (2026-10-09)
 
 
